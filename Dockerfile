@@ -4,7 +4,7 @@
 # index covering amd64, arm64 and arm/v7, so the platforms cannot drift within a
 # tag. The tag follows the 8.5 minor line, so the next build picks up the next
 # patch; the release workflow records which patch in org.observium.php.version.
-FROM php:8.5-fpm-trixie AS php
+FROM php:8.6-fpm-trixie AS php
 
 ARG DEBIAN_FRONTEND=noninteractive
 
